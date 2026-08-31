@@ -1,0 +1,32 @@
+
+
+# --- Environment / Secrets ---
+.env
+*.env
+secrets.json
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+*.logs
+*.log
+
+# --- IDEs and Editors ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# --- Node.js / Frontend ---
+node_modules/
+dist/
+build/
+.npm
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+env/
